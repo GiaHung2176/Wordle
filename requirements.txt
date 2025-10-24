@@ -1,0 +1,9 @@
+# Requirements for Wordle Unlimited - Python Edition
+
+# Tkinter được sử dụng để tạo giao diện người dùng (GUI)
+tkinter
+
+# Thư viện chuẩn có sẵn trong Python (không cần cài đặt thêm):
+# - random: chọn từ ngẫu nhiên
+# - messagebox: hiển thị hộp thoại thông báo
+
